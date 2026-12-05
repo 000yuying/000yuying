@@ -1,7 +1,7 @@
 <div align="center">
   <img src="images/pixel-avatar.png" alt="像素風程式設計角色" width="220" />
 
-  # Hi, I'm Yu-Ying Chen 👋
+  # Hi, I'm Yuying 👋
 
   後端工程師｜PHP・Laravel・Go
 </div>
