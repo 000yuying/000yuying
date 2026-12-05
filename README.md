@@ -17,6 +17,14 @@
 
 ## GitHub 統計
 
-![GitHub 統計](https://github-readme-stats.vercel.app/api?username=000yuying&show_icons=true&hide_border=true)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/overview.dark.svg" />
+  <img alt="GitHub 統計" src="./assets/overview.light.svg" width="100%" />
+</picture>
 
-![常用語言](https://github-readme-stats.vercel.app/api/top-langs/?username=000yuying&layout=compact&hide_border=true)
+### 常用語言
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/languages.dark.svg" />
+  <img alt="公開專案使用的語言" src="./assets/languages.light.svg" width="100%" />
+</picture>
