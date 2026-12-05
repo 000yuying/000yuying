@@ -1,5 +1,7 @@
 <div align="center">
   <img src="images/pixel-avatar.png" alt="像素風程式設計角色" width="220" />
+  <br />
+  <img src="images/pixel-avatar-night.png" alt="夜空下使用筆電的像素風角色" width="260" />
 
   # Hi, I'm Yuying 👋
 
