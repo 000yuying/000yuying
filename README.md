@@ -1,28 +1,28 @@
 <div align="center">
-  <img src="images/pixel-avatar-night.png" alt="夜空下使用筆電的像素風角色" width="260" />
+  <img src="images/pixel-avatar-night.png" alt="Pixel art character coding under a night sky" width="260" />
 
   # Hi, I'm Yuying 👋
 
-  後端工程師｜PHP・Laravel・Go
+  Backend Engineer | PHP · Laravel · Go
 </div>
 
-## 技術與工具
+## Skills & Tools
 
-- **後端：** PHP、Laravel、Filament、Go、GoFrame、RESTful API
-- **資料：** MySQL、PostgreSQL、Redis
-- **開發與部署：** Git、Docker、CI/CD、AWS、GCP
-- **其他：** OAuth 2.0、FHIR、Swagger、Postman
+- **Backend:** PHP, Laravel, Filament, Go, GoFrame, REST APIs
+- **Data:** MySQL, PostgreSQL, Redis
+- **Development & deployment:** Git, Docker, CI/CD, AWS, GCP
+- **Other:** OAuth 2.0, FHIR, Swagger, Postman
 
-## GitHub 統計
+## GitHub Stats
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/overview.dark.svg" />
-  <img alt="GitHub 統計" src="./assets/overview.light.svg" width="100%" />
+  <img alt="GitHub statistics" src="./assets/overview.light.svg" width="100%" />
 </picture>
 
-### 常用語言
+### Languages in My Public Repositories
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/languages.dark.svg" />
-  <img alt="公開專案使用的語言" src="./assets/languages.light.svg" width="100%" />
+  <img alt="Languages used in my public repositories" src="./assets/languages.light.svg" width="100%" />
 </picture>
