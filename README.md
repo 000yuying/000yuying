@@ -3,8 +3,14 @@
 
   # Hi, I'm Yuying 👋
 
-  Backend Engineer | PHP · Laravel · Go
+  Software Engineer · Backend-focused | PHP · Laravel · Go
 </div>
+
+## 作品集
+
+[查看我的作品集](https://000yuying.github.io/)
+
+排班、進銷存、離線收銀、購物網站與資安學習作品。
 
 ## Skills & Tools
 
