@@ -6,11 +6,11 @@
   Software Engineer · Backend-focused | PHP · Laravel · Go
 </div>
 
-## Portfolio
+## Side Projects
 
-[View my portfolio →](https://000yuying.github.io/)
+[Browse my side projects →](https://000yuying.github.io/)
 
-Shift scheduling, inventory, offline POS, e-commerce, and a security learning site — built with Go, Python, Rust, and Kotlin.
+Learning projects where I practice backend design across languages: shift scheduling, inventory, offline POS, e-commerce, and a security learning site — built with Go, Python, Rust, and Kotlin.
 
 ## Skills & Tools
 
