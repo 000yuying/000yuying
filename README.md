@@ -6,11 +6,11 @@
   Software Engineer · Backend-focused | PHP · Laravel · Go
 </div>
 
-## 作品集
+## Portfolio
 
-[查看我的作品集](https://000yuying.github.io/)
+[View my portfolio →](https://000yuying.github.io/)
 
-排班、進銷存、離線收銀、購物網站與資安學習作品。
+Shift scheduling, inventory, offline POS, e-commerce, and a security learning site — built with Go, Python, Rust, and Kotlin.
 
 ## Skills & Tools
 
